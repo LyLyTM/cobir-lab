@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cobir-lab"
+version = "0.1.0"
+description = "Toy simulation of COBIR intervention-mode routing (arXiv:2612.28357) against exact DP oracles"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["cobir_lab*"]
